@@ -21,6 +21,7 @@ slide("Coffee Shop Sales Dashboard", ["Name: Mario Nabil", "ID: 512395929",
       "Tasks: Data Visualization + Git & GitHub"])
 slide("Dataset", [f"{len(df)} orders during 2025", "Columns: " + ", ".join(df.columns),
       f"Total revenue: {df.Total.sum():,} EGP", f"Average order: {df.Total.mean():.1f} EGP"])
+slide("Power BI Dashboard", img="charts/powerbi_dashboard.jpg")
 for name, t in [("revenue_by_month", "Revenue by Month"), ("revenue_by_product", "Revenue by Product"),
                 ("revenue_by_city", "Revenue Share by City"), ("payment_methods", "Orders by Payment Method")]:
     slide(t, img=f"charts/{name}.png")

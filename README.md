@@ -10,6 +10,7 @@ python make_dataset.py   # creates sales_data.csv
 python analysis.py       # prints KPIs and saves charts in charts/
 
 ## Files
+- Sales-Dashboard.pbix: Power BI dashboard
 - sales_data.csv: the dataset (load it into Power BI / Tableau)
 - analysis.py: KPIs + charts
 - charts/: generated charts
