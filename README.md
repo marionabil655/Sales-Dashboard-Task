@@ -13,3 +13,4 @@ python analysis.py       # prints KPIs and saves charts in charts/
 - sales_data.csv: the dataset (load it into Power BI / Tableau)
 - analysis.py: KPIs + charts
 - charts/: generated charts
+- Sales-Dashboard-Presentation.pptx: presentation (python make_presentation.py)
